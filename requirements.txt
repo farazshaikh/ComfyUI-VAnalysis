@@ -1,0 +1,5 @@
+facenet-pytorch
+scipy
+opencv-python
+pillow
+numpy
